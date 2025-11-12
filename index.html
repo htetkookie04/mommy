@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Mom!</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Background music -->
+    <audio
+      id="birthdaySong"
+      loop
+      preload="metadata"
+      playsinline
+      title='Audio player for "Kids" by Sasha Alex Sloan'
+    >
+      <source src="assets/audio/kids-sasha-alex-sloan.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+
+    <div class="container">
+      <!-- Floral header decoration -->
+      <div class="floral-header">
+        <div class="flower">🌸</div>
+        <div class="flower">🌺</div>
+        <div class="flower">🌷</div>
+      </div>
+
+      <!-- Main content -->
+      <div class="content">
+        <div
+          class="language-switcher"
+          role="group"
+          aria-label="Language selection"
+        >
+          <button
+            class="language-btn"
+            type="button"
+            data-lang="en"
+            aria-pressed="true"
+          >
+            EN
+          </button>
+          <button
+            class="language-btn"
+            type="button"
+            data-lang="my"
+            aria-pressed="false"
+          >
+            MY
+          </button>
+        </div>
+        <h1 class="main-title" data-i18n="mainTitle">Happy Birthday, Mom!</h1>
+
+        <div class="message-card">
+          <p data-i18n="messageGreeting">Dearest Mom,</p>
+
+          <p data-i18n="messageParagraph1">
+            On your special day, I want you to know how much you mean to me. You
+            are the gentle breeze that soothes my soul, the warm sunshine that
+            brightens my days, and the steady anchor that keeps me grounded.
+          </p>
+
+          <p data-i18n="messageParagraph2">
+            Your endless love, unwavering support, and countless sacrifices have
+            shaped me into who I am today. Every lesson you've taught me, every
+            hug you've given me, and every prayer you've whispered for me has
+            been a gift beyond measure.
+          </p>
+
+          <p data-i18n="messageParagraph3">
+            You are not just my mother, but my best friend, my mentor, my hero.
+            Your strength inspires me, your wisdom guides me, and your love
+            surrounds me always.
+          </p>
+
+          <p data-i18n="messageParagraph4">
+            Thank you for being my safe harbor in life's storms, my greatest
+            cheerleader in moments of triumph, and my constant source of
+            comfort.
+          </p>
+
+          <p class="signature" data-i18n="messageSignature">
+            With all my love,<br />Htet
+          </p>
+        </div>
+
+        <!-- Photo Gallery Section -->
+        <div class="gallery-section">
+          <h2 data-i18n="galleryTitle">Our Precious Moments</h2>
+          <div class="gallery-container">
+            <div class="gallery-item">
+              <img
+                src="photo/mom1.jpg"
+                alt="Mom sharing a joyful moment"
+                data-i18n-alt="imgJoyfulMoment"
+              />
+              <div class="caption" data-i18n="captionLove">Moments of Love</div>
+            </div>
+            <div class="gallery-item">
+              <img
+                src="photo/mom2.jpg"
+                alt="Mom smiling warmly"
+                data-i18n-alt="imgSmilingWarmly"
+              />
+              <div class="caption" data-i18n="captionHero">Forever My Hero</div>
+            </div>
+            <div class="gallery-item">
+              <img
+                src="photo/mom3.jpg"
+                alt="Mom and child enjoying time together"
+                data-i18n-alt="imgTimeTogether"
+              />
+              <div class="caption" data-i18n="captionMemories">
+                Timeless Memories
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img
+                src="photo/mom4.jpg"
+                alt="Mom sharing a loving hug"
+                data-i18n-alt="imgLovingHug"
+              />
+              <div class="caption" data-i18n="captionBond">
+                Unbreakable Bond
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Final Message -->
+        <div class="video-section" aria-labelledby="videoCaption">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube.com/embed/1hySDLrCqXQ?rel=0&modestbranding=1&playsinline=1"
+              title="Kids – Sasha Alex Sloan (YouTube video)"
+              referrerpolicy="strict-origin-when-cross-origin"
+              frameborder="0"
+              loading="eager"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="video-fallback" data-video-fallback>
+            <p data-i18n="videoFallbackMessage">
+              If the video takes a moment to appear, you can open it directly:
+            </p>
+            <a
+              class="video-fallback-link"
+              href="https://www.youtube.com/watch?v=1hySDLrCqXQ"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="videoFallbackLink"
+            >
+              Watch “Kids” on YouTube
+            </a>
+          </div>
+          <p class="video-caption" id="videoCaption" data-i18n="videoCaption">
+            For Mom
+          </p>
+        </div>
+
+        <div class="final-message">
+          <p data-i18n="finalMessage">
+            Happy Birthday, Mom — You are my sunshine, my strength, and my
+            forever home.
+          </p>
+        </div>
+
+        <!-- Music control -->
+      </div>
+
+      <!-- Floral footer decoration -->
+      <div class="floral-footer">
+        <div class="flower">🌷</div>
+        <div class="flower">🌺</div>
+        <div class="flower">🌸</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
